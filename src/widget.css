@@ -1,0 +1,127 @@
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600&display=swap');
+
+/* :host removed as we are not in Shadow DOM yet */
+/* Variables now scoped to the widget class */
+
+.heative-widget {
+    --heative-green: #5dc093;
+    --heative-orange: #f47b45;
+    --heative-text: #414141;
+    --heative-bg: #ffffff;
+    --radius-container: 24px;
+    --radius-button: 9999px;
+    --radius-input: 8px;
+
+    font-family: 'Lexend', sans-serif;
+    color: var(--heative-text);
+    width: 100%;
+    max-width: 100%;
+    /* padding: 24px;  Removed to avoid double tile */
+    border-radius: var(--radius-container);
+    /* background-color: var(--heative-bg); Removed to avoid double tile */
+    /* box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05); Removed to avoid double tile */
+    box-sizing: border-box;
+}
+
+.heative-widget * {
+    box-sizing: border-box;
+}
+
+.heative-title {
+    font-size: 1.5rem;
+    /* ~24px */
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: var(--heative-text);
+}
+
+.heative-subtitle {
+    font-size: 1rem;
+    margin-bottom: 24px;
+    color: #666;
+    line-height: 1.5;
+}
+
+.heative-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.heative-input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.heative-label {
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.heative-input {
+    padding: 12px 16px;
+    border: 1px solid #ddd;
+    border-radius: var(--radius-input);
+    font-size: 1rem;
+    font-family: inherit;
+    transition: border-color 0.2s;
+}
+
+.heative-input:focus {
+    outline: none;
+    border-color: var(--heative-green);
+}
+
+.heative-button {
+    background-color: var(--heative-green);
+    color: white;
+    border: none;
+    padding: 14px 24px;
+    border-radius: var(--radius-button);
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.1s;
+    margin-top: 8px;
+}
+
+.heative-button:hover {
+    background-color: #4ab386;
+}
+
+.heative-button:active {
+    transform: scale(0.98);
+}
+
+.heative-button:disabled {
+    background-color: #a0d4be;
+    cursor: not-allowed;
+}
+
+.heative-error {
+    color: #d32f2f;
+    background-color: #ffebee;
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    margin-top: 10px;
+}
+
+.heative-success {
+    text-align: center;
+    padding: 20px 0;
+}
+
+.heative-success-icon {
+    font-size: 3rem;
+    color: var(--heative-green);
+    margin-bottom: 16px;
+}
+
+.heative-privacy {
+    font-size: 0.8rem;
+    color: #888;
+    margin-top: 16px;
+    text-align: center;
+}
